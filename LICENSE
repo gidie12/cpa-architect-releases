@@ -1,37 +1,50 @@
 CPA Architect Editor
 Copyright (c) 2026 Hessels IT Consultancy. All rights reserved.
 
-PROPRIETARY SOFTWARE LICENSE
+SOFTWARE LICENSE
 
-This software, including its source code, object code, documentation and all
-associated files (the "Software"), is the proprietary and confidential property
-of Hessels IT Consultancy and is protected by copyright law and international
-treaties.
+This license applies to the CPA Architect Editor as published by Hessels IT
+Consultancy: its executables, installers and documentation (the "Software").
+The Software is the property of Hessels IT Consultancy and is protected by
+copyright law and international treaties. By installing or using the Software
+you accept this license.
 
-1. No rights are granted to use, copy, modify, merge, publish, distribute,
-   sublicense, sell or otherwise exploit the Software, in whole or in part,
-   except under a separate written license agreement with
-   Hessels IT Consultancy.
+1. Free edition. You may install and use the Software free of charge, without
+   time limit, on any number of computers, for any purpose, including
+   commercial use within your organization.
 
-2. Licensees may use the Software only within the scope, term and number of
-   users stated in their license agreement.
+2. Pro features. Some features of the Software (the "Pro features") only work
+   with a valid license key from Hessels IT Consultancy. A license key may be
+   used only by the licensee, within the number of users and the term stated
+   with the key and in the terms under which it was bought
+   (https://cpa-architect.app/editor). When a key expires, the Software
+   continues as the free edition.
 
-3. Reverse engineering, decompiling, disassembling, or circumventing any
-   license check or technical protection of the Software is prohibited, except
-   to the extent such restriction is expressly prohibited by applicable law.
+3. Distribution. You may pass on unmodified copies of the installers and
+   executables as published by Hessels IT Consultancy, for example for rollout
+   within your organization, provided this license is included. You may not
+   sell the Software, distribute modified copies, or share license keys.
 
-4. The source code of the Software is confidential. Access to it does not
-   grant any right to use it, and it may not be disclosed to third parties.
+4. Restrictions. You may not modify, reverse engineer, decompile or
+   disassemble the Software, nor circumvent or disable the license key check
+   or any other technical protection, except to the extent such restriction
+   is expressly prohibited by applicable law.
 
-5. All copies of the Software must retain this copyright notice.
+5. Source code. The source code of the Software is confidential and is not
+   licensed under this license. Access to it does not grant any right to use
+   it, and it may not be disclosed to third parties.
 
-6. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-   IMPLIED, EXCEPT AS EXPRESSLY STATED IN A WRITTEN LICENSE AGREEMENT. TO THE
-   MAXIMUM EXTENT PERMITTED BY LAW, HESSELS IT CONSULTANCY SHALL NOT BE LIABLE
-   FOR ANY INDIRECT, INCIDENTAL OR CONSEQUENTIAL DAMAGES ARISING FROM THE USE
-   OF THE SOFTWARE.
+6. All copies of the Software must retain this copyright notice. Hessels IT
+   Consultancy retains all rights not expressly granted in this license.
 
-7. This license is governed by the laws of the Netherlands.
+7. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY AND
+   FITNESS FOR A PARTICULAR PURPOSE, EXCEPT AS EXPRESSLY STATED IN THE TERMS
+   UNDER WHICH A LICENSE KEY WAS BOUGHT. TO THE MAXIMUM EXTENT PERMITTED BY
+   LAW, HESSELS IT CONSULTANCY SHALL NOT BE LIABLE FOR ANY INDIRECT,
+   INCIDENTAL OR CONSEQUENTIAL DAMAGES ARISING FROM THE USE OF THE SOFTWARE.
+
+8. This license is governed by the laws of the Netherlands.
 
 Third-party components included in the Software remain subject to their own
-licenses.
+licenses; see THIRD-PARTY-LICENSES.txt.
