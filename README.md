@@ -16,7 +16,17 @@ Get the latest version from [Releases](../../releases/latest):
   (runs without installation)
 - **macOS**: `CpaArchitectEditor-macos.dmg` (Apple Silicon and Intel): open it and drag the app to Applications
 
-The editor checks this page for new versions.
+The editor checks this page for new versions. Your license key is stored outside the program folder
+(`%APPDATA%\CPA Architect` on Windows, `~/Library/Application Support/CPA Architect` on macOS), so it stays in place
+when you install a new version.
+
+## What's new
+
+**2.1.0**
+
+- Update a certificate in several CPAs at once (Pro): choose the renewed certificate and the CPAs, check the preview
+  per CPA, and every updated CPA is saved with the next CPA ID (`…_V001` becomes `…_V002`). The original files are
+  not changed.
 
 ## Free and Pro
 
@@ -28,8 +38,11 @@ The editor checks this page for new versions.
 | Anonymize a CPA for support or test data | ✓ | ✓ |
 | New CPA from an existing one | | ✓ |
 | Fix buttons for references to a missing id | | ✓ |
-| Batch editing of several CPAs (planned) | | ✓ |
-| Git support (planned) | | ✓ |
+| Update a certificate in several CPAs at once | | ✓ |
+| Workspace: all CPAs of a folder in one overview, with expiry and schema status (next version) | ✓ | ✓ |
+| Git in the workspace: pull, commit and push (next version) | | ✓ |
+| Team mode on git: claim a CPA, review and approve changes (planned) | | ✓ |
+| More batch changes, such as endpoints and dates (planned) | | ✓ |
 
 The free edition has no time limit. Enter a license key under **Help > License…** to unlock the Pro features; the key
 is checked on your computer, without an internet connection. When a key expires, the editor continues as the free
