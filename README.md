@@ -22,6 +22,18 @@ when you install a new version.
 
 ## What's new
 
+**2.3.0**
+
+- Workspace: CPAs with the same name (the CPA ID without its version, such as `…_V001` and `…_V002`) are recognised
+  as versions of one CPA. Each row shows whether it is the newest version, an older one, or has the same CPA ID as
+  another file. The **Newest** filter shows only the newest version per CPA, and the list can be sorted by CPA name
+  with the newest version first.
+- When you open a CPA that has a newer version in the workspace, the log says so.
+- Certificates: the detail panel no longer overlaps the certificate list in narrow windows or next to the workspace,
+  and its buttons wrap.
+- The serial number of a certificate is shown as Windows shows it (for example `0098a621`); hover for the decimal
+  number from the CPA.
+
 **2.2.0**
 
 - Workspace: open a folder (or git clone) and see all its CPAs in one panel, with the end date, the first
