@@ -22,6 +22,15 @@ when you install a new version.
 
 ## What's new
 
+**2.2.0**
+
+- Workspace: open a folder (or git clone) and see all its CPAs in one panel, with the end date, the first
+  certificate to expire and the schema status. Filters for expiring CPAs, errors and uncommitted changes; tick CPAs
+  to update a certificate in all of them at once (Pro).
+- Git in the workspace (Pro): pull, commit and push without leaving the editor.
+- A new look: a header above the CPA, the workspace docked on the left and compact one-line fix messages.
+- **Settings > Settings…**: choose from how many days before the end date a CPA counts as expiring.
+
 **2.1.0**
 
 - Update a certificate in several CPAs at once (Pro): choose the renewed certificate and the CPAs, check the preview
@@ -39,8 +48,8 @@ when you install a new version.
 | New CPA from an existing one | | ✓ |
 | Fix buttons for references to a missing id | | ✓ |
 | Update a certificate in several CPAs at once | | ✓ |
-| Workspace: all CPAs of a folder in one overview, with expiry and schema status (next version) | ✓ | ✓ |
-| Git in the workspace: pull, commit and push (next version) | | ✓ |
+| Workspace: all CPAs of a folder in one overview, with expiry and schema status | ✓ | ✓ |
+| Git in the workspace: pull, commit and push | | ✓ |
 | Team mode on git: claim a CPA, review and approve changes (planned) | | ✓ |
 | More batch changes, such as endpoints and dates (planned) | | ✓ |
 
