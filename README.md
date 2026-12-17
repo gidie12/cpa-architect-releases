@@ -22,6 +22,13 @@ when you install a new version.
 
 ## What's new
 
+**2.4.3**
+
+- Certificates: **Up** and **Down** on each certificate card move it one place in its chain.
+- A chain whose certificates are only out of order now says so in one clear message, with a **Put in order**
+  button that puts it right (leaf first, then the certificate that issued it, up to the root).
+- A root certificate is labelled Root wherever it sits in the chain.
+
 **2.4.2**
 
 - Certificates: the certificate that breaks a chain is marked on its own card, with a red border, the **Invalid**
