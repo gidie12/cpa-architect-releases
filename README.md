@@ -22,6 +22,19 @@ when you install a new version.
 
 ## What's new
 
+**2.4.1**
+
+- Reading a workspace is much faster (300 CPAs in well under a second).
+- Update certificate in several CPAs: **this certificate:** can also pick an intermediate or root certificate. The
+  result table is compact, with one row per CPA, an **Only problems** filter and a clear status.
+- Save: tick **Save with a comment that lists the changes** to add a Comment with all changes, and **Save as
+  `<CPA ID>.xml`** to name the file after the CPA ID.
+- **Show changes…** is greyed out when there are no changes.
+- An invalid certificate chain counts as an error: red in the workspace, in the **Errors** filter and on the
+  Certificates tab.
+- All hover texts have one clear style, and the version hover names the newest version ("v1 · 6 versions, newest
+  v9").
+
 **2.4.0**
 
 - Workspace: the CPAs are shown in a tree of their folders (**Show folders** in the **…** menu turns it off). A
