@@ -22,6 +22,15 @@ when you install a new version.
 
 ## What's new
 
+**2.4.4**
+
+- Workspace: when git has no password for the remote, Pull and Push ask for a user name and password or token,
+  or for the passphrase of your SSH key, and try again. Git's credential manager remembers what works.
+- Saving: the comment that lists the changes gets a language. After saving, **Show changes…** no longer shows the
+  changes you saved.
+- The save window is tidier, and long certificate lines are shortened.
+- Update certificate in several CPAs: clearer **Save** options, with a warning when saving would fail.
+
 **2.4.3**
 
 - Certificates: **Up** and **Down** on each certificate card move it one place in its chain.
