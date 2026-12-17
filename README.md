@@ -22,6 +22,21 @@ when you install a new version.
 
 ## What's new
 
+**2.4.0**
+
+- Workspace: the CPAs are shown in a tree of their folders (**Show folders** in the **…** menu turns it off). A
+  search or filter that hides a ticked CPA unticks it, so a batch update only takes the CPAs you see. The "same ID"
+  label is gone.
+- Update certificate in several CPAs:
+  - **this certificate:** replaces one certificate you pick from the CPAs, whatever its name, with the new one, for
+    example the certificate of an old supplier in all production CPAs.
+  - **Set the end date from the new certificate** and **Set the start date to now**.
+  - Checks the chain of every replaced certificate: issuer, CA certificate, signature and validity.
+  - The chosen files are listed with their folder, a **Save** section explains where the updated CPAs go and how
+    they are named, and the table shows the file each CPA is saved as. The window stays within the screen.
+- Certificates: the status is **Invalid** when the certificates of a chain do not belong together, with the reason
+  under it.
+
 **2.3.0**
 
 - Workspace: CPAs with the same name (the CPA ID without its version, such as `…_V001` and `…_V002`) are recognised
