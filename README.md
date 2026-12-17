@@ -22,6 +22,13 @@ when you install a new version.
 
 ## What's new
 
+**2.4.2**
+
+- Certificates: the certificate that breaks a chain is marked on its own card, with a red border, the **Invalid**
+  badge and the reason.
+- Update certificate in several CPAs: **Replace for** limits the update to one partner. Only that partner's
+  certificates are replaced; the other partners keep theirs.
+
 **2.4.1**
 
 - Reading a workspace is much faster (300 CPAs in well under a second).
